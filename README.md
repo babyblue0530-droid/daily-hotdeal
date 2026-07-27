@@ -13,28 +13,21 @@ daily-hotdeal/
 ├── js/admin.js          # 관리자 CRUD, Claude in Chrome 연동 함수
 ├── sitemap.xml
 ├── robots.txt
-├── CNAME                # daily-hotdeal.com 커스텀 도메인
-└── .github/workflows/deploy.yml  # GitHub Pages 자동 배포
+└── CNAME                # daily-hotdeal.com 커스텀 도메인
 ```
 
-## GitHub에 올리고 배포하는 방법
+## GitHub 배포 (완료됨)
 
-1. 이 폴더 전체를 `babyblue0530-droid/daily-hotdeal` 저장소에 push 합니다.
+`babyblue0530-droid/daily-hotdeal` 저장소의 `main` 브랜치에 이미 push 완료했습니다.
 
-   ```bash
-   cd daily-hotdeal
-   git init
-   git add .
-   git commit -m "Initial commit: DailyHotdeal site"
-   git branch -M main
-   git remote add origin https://github.com/babyblue0530-droid/daily-hotdeal.git
-   git push -u origin main
-   ```
+GitHub Pages 배포 설정만 하면 됩니다.
 
-2. GitHub 저장소 → **Settings → Pages** 에서 Source를 **GitHub Actions**로 설정합니다.
-   (`.github/workflows/deploy.yml`이 push할 때마다 자동 배포합니다.)
+1. 저장소 → **Settings → Pages** 에서 Source를 **Deploy from a branch**로 설정,
+   Branch는 `main` / `/(root)`로 선택 후 저장.
+   (fine-grained PAT에 `workflow` 권한이 없어 GitHub Actions 배포 대신
+   브랜치 기반 배포 방식을 사용합니다.)
 
-3. **Settings → Pages → Custom domain**에 `daily-hotdeal.com` 입력 후 저장.
+2. **Settings → Pages → Custom domain**에 `daily-hotdeal.com` 입력 후 저장.
    도메인 등록기관(가비아 등)에서 아래 DNS를 설정합니다.
    - A 레코드 4개를 GitHub Pages IP로: 185.199.108.153 / .109.153 / .110.153 / .111.153
    - 또는 CNAME을 `babyblue0530-droid.github.io`로
@@ -49,20 +42,37 @@ daily-hotdeal/
    할인율은 원가·할인가 입력 시 자동 계산됩니다.
 3. 등록된 상품은 하단 목록에서 **수정 / 종료 / 삭제** 가능합니다.
    "종료" 처리된 상품은 메인 화면 카드 그리드에서 숨겨집니다.
-4. 모든 데이터는 브라우저의 **localStorage**에 저장됩니다 (서버/DB 없음).
-   다른 브라우저·기기에서는 데이터가 공유되지 않으니, 실제 운영 시 여러 관리자가
-   동시에 쓸 경우 별도 백엔드 연동이 필요합니다.
+4. 관리자 화면 자체의 데이터는 브라우저 **localStorage**에 저장되는 "임시 초안"입니다.
+   실제 방문자에게 보이는 건 저장소에 커밋된 **`products.json`**뿐입니다
+   (아래 "실제 공개 데이터: products.json" 참고). localStorage 편집만으로는
+   다른 방문자에게 아무 변화가 없습니다.
+
+## 실제 공개 데이터: products.json
+
+GitHub Pages는 서버/DB가 없는 정적 호스팅이라, 관리자 화면의 localStorage만으로는
+실제 방문자에게 상품이 보이지 않습니다. 그래서 `products.json`(저장소 루트)이
+"발행본" 역할을 하고, `js/app.js`가 페이지 로드시 이 파일을 fetch해서 카드 그리드를
+렌더링합니다. 이미지 파일은 `images/p1.jpg` ~ `images/p12.jpg`처럼 저장소에
+함께 커밋되어 있습니다.
+
+즉 상품을 실제로 등록/수정하려면 `products.json`(과 필요하면 `images/`)을 갱신하고
+GitHub에 push까지 해야 합니다. 관리자 화면에서 입력한 내용은 그 브라우저의 미리보기일
+뿐이므로, 실제 반영은 Claude에게 요청해서 처리하는 방식을 권장합니다.
 
 ## Claude in Chrome으로 상품 가져오기
 
-관리자 모달의 **"쿠팡 파트너스에서 가져오기"** 버튼을 누르면 쿠팡 파트너스 사이트가
-새 탭으로 열립니다. 그 상태에서 Claude(Chrome 확장 연동)에게 다음과 같이 요청하세요.
+쿠팡 파트너스(partners.coupang.com)는 Claude in Chrome의 안전 정책상 접근이
+차단된 도메인이라 자동 스크래핑은 불가능합니다. 대신 다음 방식으로 등록합니다.
 
-> "지금 연 쿠팡 파트너스 골드박스 페이지에서 상품 정보를 읽어서
-> DailyHotdeal 관리자 폼에 자동으로 입력해줘"
+1. 쿠팡 파트너스 골드박스 목록 화면을 캡처(스크린샷)해서 Claude에게 전달
+2. 각 상품의 파트너스 링크(URL)를 함께 전달
+3. Claude가 스크린샷에서 상품 이미지를 잘라내고, 제목/원가/할인가를 읽어
+   `products.json`에 추가한 뒤 GitHub에 커밋/push
 
-Claude in Chrome이 페이지 텍스트를 읽고, DailyHotdeal 관리자 탭에서
-아래 전역 함수를 호출해 폼을 채웁니다.
+관리자 모달의 **"쿠팡 파트너스에서 가져오기"** 버튼은 참고용으로 파트너스 사이트를
+새 탭으로 열어주지만, 실제 등록은 위 스크린샷 공유 방식으로 진행하면 됩니다.
+브라우저 폼에 직접 입력하는 경우 아래 전역 함수를 사용할 수도 있습니다
+(단, 이 경우도 localStorage 초안일 뿐 별도 게시 작업이 필요합니다).
 
 ```js
 dhImportProduct({
