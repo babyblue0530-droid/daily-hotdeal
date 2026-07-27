@@ -1,9 +1,19 @@
 /*
  * DailyHotdeal - 메인 렌더링 스크립트
- * localStorage에 저장된 상품 데이터를 읽어 카드 그리드로 렌더링한다.
- * 데이터는 admin.js 에서 등록/수정/삭제되며 이 파일과 STORAGE_KEY를 공유한다.
+ *
+ * 데이터 소스가 두 가지다.
+ *  1) products.json - 저장소에 커밋되어 실제 방문자에게 공개 노출되는 "발행본" 데이터.
+ *     GitHub Pages는 정적 호스팅이라 서버/DB가 없으므로, 상품 등록 결과가
+ *     모든 방문자에게 보이려면 반드시 이 파일이 갱신되고 커밋/배포되어야 한다.
+ *  2) localStorage(dh_products) - 관리자 화면에서 편집 중인 "임시 초안".
+ *     이 값은 그 브라우저에만 남아있고 다른 방문자에게는 보이지 않는다.
+ *
+ * 그래서 첫 화면 로드시 products.json을 우선 fetch해서 보여주고,
+ * (관리자 세션에서 방금 수정한 내용을 바로 미리보기하고 싶을 때만) 실패하거나
+ * 로컬에 더 최신 초안이 있을 때 localStorage로 대체한다.
  */
 window.DH_STORAGE_KEY = "dh_products";
+window.DH_PRODUCTS_JSON_URL = "products.json";
 
 function dhGetProducts() {
   try {
@@ -18,6 +28,13 @@ function dhSaveProducts(products) {
   localStorage.setItem(window.DH_STORAGE_KEY, JSON.stringify(products));
 }
 
+function dhFetchPublishedProducts() {
+  return fetch(window.DH_PRODUCTS_JSON_URL, { cache: "no-store" })
+    .then(function (res) { return res.ok ? res.json() : []; })
+    .then(function (data) { return Array.isArray(data) ? data : []; })
+    .catch(function () { return []; });
+}
+
 function dhFormatPrice(num) {
   var n = Number(num) || 0;
   return n.toLocaleString("ko-KR") + "원";
@@ -29,12 +46,12 @@ function dhEscapeHtml(str) {
   return div.innerHTML;
 }
 
-function dhRenderCards() {
+function dhRenderCardsFromData(allProducts) {
   var grid = document.getElementById("cardGrid");
   var emptyMsg = document.getElementById("emptyMsg");
   if (!grid) return;
 
-  var products = dhGetProducts().filter(function (p) { return !p.ended; });
+  var products = (allProducts || []).filter(function (p) { return !p.ended; });
 
   grid.innerHTML = "";
 
@@ -73,6 +90,28 @@ function dhRenderCards() {
     });
 
     grid.appendChild(card);
+  });
+}
+
+/*
+ * 관리자 세션(sessionStorage.dh_admin_ok === "1")이면 localStorage의 초안을
+ * 즉시 미리보기로 보여주고, 일반 방문자에게는 항상 products.json(발행본)을 보여준다.
+ * products.json fetch가 실패하면(로컬에서 file://로 열었을 때 등) localStorage로 대체한다.
+ */
+function dhRenderCards() {
+  var isAdminSession = sessionStorage.getItem("dh_admin_ok") === "1";
+
+  if (isAdminSession) {
+    dhRenderCardsFromData(dhGetProducts());
+    return;
+  }
+
+  dhFetchPublishedProducts().then(function (published) {
+    if (published.length > 0) {
+      dhRenderCardsFromData(published);
+    } else {
+      dhRenderCardsFromData(dhGetProducts());
+    }
   });
 }
 

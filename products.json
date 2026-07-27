@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p_seed_1",
+    "imageUrl": "images/p1.jpg",
+    "title": "코카콜라 오리지널, 190ml, 30개",
+    "originalPrice": 21900,
+    "salePrice": 13360,
+    "discountRate": 39,
+    "landingUrl": "https://link.coupang.com/a/fISJJLdJ1g",
+    "ended": false
+  },
+  {
+    "id": "p_seed_2",
+    "imageUrl": "images/p2.jpg",
+    "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 2개",
+    "originalPrice": 39900,
+    "salePrice": 20990,
+    "discountRate": 47,
+    "landingUrl": "https://link.coupang.com/a/fISKX4HQTA",
+    "ended": false
+  },
+  {
+    "id": "p_seed_3",
+    "imageUrl": "images/p3.jpg",
+    "title": "칠성사이다 제로, 210ml, 30개",
+    "originalPrice": 16900,
+    "salePrice": 12860,
+    "discountRate": 24,
+    "landingUrl": "https://link.coupang.com/a/fISMEsPJGC",
+    "ended": false
+  },
+  {
+    "id": "p_seed_4",
+    "imageUrl": "images/p4.jpg",
+    "title": "베베앙 120 유아물티슈 캡형, 50g, 120매, 10개",
+    "originalPrice": 25900,
+    "salePrice": 9600,
+    "discountRate": 63,
+    "landingUrl": "https://link.coupang.com/a/fISNBub1VY",
+    "ended": false
+  },
+  {
+    "id": "p_seed_5",
+    "imageUrl": "images/p5.jpg",
+    "title": "매일두유 고단백 플레인 두유, 190ml, 24개",
+    "originalPrice": 31200,
+    "salePrice": 15100,
+    "discountRate": 52,
+    "landingUrl": "https://link.coupang.com/a/fISOjdzp3Q",
+    "ended": false
+  },
+  {
+    "id": "p_seed_6",
+    "imageUrl": "images/p6.jpg",
+    "title": "헤드앤숄더 두피 토탈 솔루션 샴푸 쿨 멘솔, 1.2L, 1개",
+    "originalPrice": 15900,
+    "salePrice": 10900,
+    "discountRate": 31,
+    "landingUrl": "https://link.coupang.com/a/fISPOY8XpA",
+    "ended": false
+  },
+  {
+    "id": "p_seed_7",
+    "imageUrl": "images/p7.jpg",
+    "title": "Hisense 하이센스 4K QD Mini LED 스마트TV 65U6N",
+    "originalPrice": 847960,
+    "salePrice": 678670,
+    "discountRate": 20,
+    "landingUrl": "https://link.coupang.com/a/fISU0MWrKK",
+    "ended": false
+  },
+  {
+    "id": "p_seed_8",
+    "imageUrl": "images/p8.jpg",
+    "title": "[2026년형] NICESUN 가정용 냉풍기 거실/침실",
+    "originalPrice": 359900,
+    "salePrice": 66400,
+    "discountRate": 82,
+    "landingUrl": "https://link.coupang.com/a/fISVEVql7A",
+    "ended": false
+  },
+  {
+    "id": "p_seed_9",
+    "imageUrl": "images/p9.jpg",
+    "title": "탐사 강력 겔 탈취제 포레스트 우디향, 230g, 2개",
+    "originalPrice": 12490,
+    "salePrice": 11490,
+    "discountRate": 8,
+    "landingUrl": "https://link.coupang.com/a/fISWi4NvbM",
+    "ended": false
+  },
+  {
+    "id": "p_seed_10",
+    "imageUrl": "images/p10.jpg",
+    "title": "[충청][단독특가] 리솜리조트 전지점 스파&워터파크 이용권",
+    "originalPrice": 50000,
+    "salePrice": 31300,
+    "discountRate": 37,
+    "landingUrl": "https://link.coupang.com/a/fISWZXLZxA",
+    "ended": false
+  },
+  {
+    "id": "p_seed_11",
+    "imageUrl": "images/p11.jpg",
+    "title": "[춘천][공식판매처][특가] 레고랜드 1일 이용권",
+    "originalPrice": 66000,
+    "salePrice": 34000,
+    "discountRate": 48,
+    "landingUrl": "https://link.coupang.com/a/fISX4RjOSq",
+    "ended": false
+  },
+  {
+    "id": "p_seed_12",
+    "imageUrl": "images/p12.jpg",
+    "title": "[평창][본사직영] 휘닉스 리조트 평창, 숙박세일페스타",
+    "originalPrice": 297000,
+    "salePrice": 267300,
+    "discountRate": 10,
+    "landingUrl": "https://link.coupang.com/a/fISYzrhzVc",
+    "ended": false
+  }
+]
