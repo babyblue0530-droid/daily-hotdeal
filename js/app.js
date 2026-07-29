@@ -68,13 +68,13 @@ function dhRenderCardsFromData(allProducts) {
       '<a class="deal-card-link" href="' + dhEscapeHtml(p.landingUrl) + '" target="_blank" rel="noopener sponsored nofollow" data-track-id="' + dhEscapeHtml(p.id) + '">' +
         '<div class="deal-img-wrap">' +
           '<img src="' + dhEscapeHtml(p.imageUrl) + '" alt="' + dhEscapeHtml(p.title) + '" loading="lazy">' +
-          '<span class="discount-badge">' + dhEscapeHtml(p.discountRate) + '%</span>' +
         '</div>' +
         '<div class="deal-info">' +
           '<div class="deal-title">' + dhEscapeHtml(p.title) + '</div>' +
           '<div class="price-row">' +
             '<span class="original-price">' + dhFormatPrice(p.originalPrice) + '</span>' +
             '<span class="sale-price">' + dhFormatPrice(p.salePrice) + '</span>' +
+            '<span class="discount-badge">' + dhEscapeHtml(p.discountRate) + '%</span>' +
           '</div>' +
         '</div>' +
       '</a>';
