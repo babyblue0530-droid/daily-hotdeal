@@ -1,6 +1,6 @@
 [
   {
-    "id": "p_seed2_1",
+    "id": "p_seed3_1",
     "imageUrl": "images/p1.jpg",
     "title": "코카콜라 제로, 350ml, 24개",
     "originalPrice": 25700,
@@ -10,7 +10,7 @@
     "ended": false
   },
   {
-    "id": "p_seed2_2",
+    "id": "p_seed3_2",
     "imageUrl": "images/p2.jpg",
     "title": "베베숲 오리진 유아물티슈 캡형, 50g, 100매, 10개",
     "originalPrice": 17900,
@@ -20,7 +20,7 @@
     "ended": false
   },
   {
-    "id": "p_seed2_3",
+    "id": "p_seed3_3",
     "imageUrl": "images/p3.jpg",
     "title": "다우니 실내건조 초고농축 섬유유연제 프레시 클린 본품",
     "originalPrice": 21700,
@@ -30,7 +30,7 @@
     "ended": false
   },
   {
-    "id": "p_seed2_4",
+    "id": "p_seed3_4",
     "imageUrl": "images/p4.jpg",
     "title": "헤트라스 프리미엄 대용량 디퓨저, 제주사려니숲길",
     "originalPrice": 52500,
@@ -40,7 +40,7 @@
     "ended": false
   },
   {
-    "id": "p_seed2_5",
+    "id": "p_seed3_5",
     "imageUrl": "images/p5.jpg",
     "title": "[홍천]★7/29 골드박스★ 비발디파크 오션월드 워터파크",
     "originalPrice": 40000,
@@ -50,17 +50,17 @@
     "ended": false
   },
   {
-    "id": "p_seed2_6",
+    "id": "p_seed2_13",
     "imageUrl": "images/p6.jpg",
-    "title": "Kipnos 높이조절 이동식 2단 사이드테이블 쇼파테이블",
-    "originalPrice": 60000,
-    "salePrice": 20400,
-    "discountRate": 66,
+    "title": "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스",
+    "originalPrice": 40000,
+    "salePrice": 23800,
+    "discountRate": 40,
     "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
     "ended": false
   },
   {
-    "id": "p_seed2_7",
+    "id": "p_seed3_7",
     "imageUrl": "images/p7.jpg",
     "title": "조양FNG HACCP인증 국산 다진마늘, 1kg, 1개",
     "originalPrice": 15000,
@@ -70,12 +70,12 @@
     "ended": false
   },
   {
-    "id": "p_seed2_8",
+    "id": "p_seed2_6",
     "imageUrl": "images/p8.jpg",
-    "title": "캐럿 여성용 인견 폴리치 반달 원피스",
-    "originalPrice": 10500,
-    "salePrice": 9900,
-    "discountRate": 6,
+    "title": "Kipnos 높이조절 이동식 2단 사이드테이블 쇼파테이블",
+    "originalPrice": 60000,
+    "salePrice": 20400,
+    "discountRate": 66,
     "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
     "ended": false
   },
@@ -83,15 +83,25 @@
     "id": "p_seed2_9",
     "imageUrl": "images/p9.jpg",
     "title": "키루에 폴딩 대용량 리빙박스 수납박스 대형 가정용 거실",
-    "originalPrice": 100600,
-    "salePrice": 49900,
-    "discountRate": 50,
+    "originalPrice": 81900,
+    "salePrice": 32000,
+    "discountRate": 61,
+    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
+    "ended": false
+  },
+  {
+    "id": "p_seed2_16",
+    "imageUrl": "images/p10.jpg",
+    "title": "조선문방구 도시락 키링 만들기 세트, 15세트, 혼합색상",
+    "originalPrice": 52500,
+    "salePrice": 29140,
+    "discountRate": 44,
     "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
     "ended": false
   },
   {
     "id": "p_seed2_10",
-    "imageUrl": "images/p10.jpg",
+    "imageUrl": "images/p11.jpg",
     "title": "[제주]★2차 골드박스★ 제주신화월드(신화테마파크",
     "originalPrice": 45000,
     "salePrice": 9900,
@@ -100,38 +110,8 @@
     "ended": false
   },
   {
-    "id": "p_seed2_11",
-    "imageUrl": "images/p11.jpg",
-    "title": "[경주][본사직영] 켄싱턴리조트 경주, 3인",
-    "originalPrice": 359900,
-    "salePrice": 329900,
-    "discountRate": 8,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
-    "id": "p_seed2_12",
-    "imageUrl": "images/p12.jpg",
-    "title": "분다버그 핑크 그레이프 후르트, 375ml, 8개",
-    "originalPrice": 19800,
-    "salePrice": 16660,
-    "discountRate": 16,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
-    "id": "p_seed2_13",
-    "imageUrl": "images/p13.jpg",
-    "title": "에이지투웨니스 시그니처 에센스 커버 팩트 인텐스",
-    "originalPrice": 40000,
-    "salePrice": 23800,
-    "discountRate": 40,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
     "id": "p_seed2_14",
-    "imageUrl": "images/p14.jpg",
+    "imageUrl": "images/p12.jpg",
     "title": "빌리프 모이스춰라이징 립밤, 핑크, 3g, 2개",
     "originalPrice": 48000,
     "salePrice": 20280,
@@ -140,48 +120,8 @@
     "ended": false
   },
   {
-    "id": "p_seed2_15",
-    "imageUrl": "images/p15.jpg",
-    "title": "우리홈즈 족저근막 리커버리 무중력 쿠션 샌들 슬리퍼",
-    "originalPrice": 17900,
-    "salePrice": 13670,
-    "discountRate": 24,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
-    "id": "p_seed2_16",
-    "imageUrl": "images/p16.jpg",
-    "title": "조선문방구 도시락 키링 만들기, 4개, 랜덤발송",
-    "originalPrice": 14000,
-    "salePrice": 8670,
-    "discountRate": 38,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
-    "id": "p_seed2_17",
-    "imageUrl": "images/p17.jpg",
-    "title": "[여수바다 앞][단하루특가] 라테라스 호텔&리조트",
-    "originalPrice": 245000,
-    "salePrice": 137000,
-    "discountRate": 44,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
-    "id": "p_seed2_18",
-    "imageUrl": "images/p18.jpg",
-    "title": "감자밭 감자빵 오리지널 냉동, 120g, 10개입, 1개",
-    "originalPrice": 32800,
-    "salePrice": 26990,
-    "discountRate": 18,
-    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
-    "ended": false
-  },
-  {
     "id": "p_seed2_19",
-    "imageUrl": "images/p19.jpg",
+    "imageUrl": "images/p13.jpg",
     "title": "듣고 말하고 쓰면서 떼는 사운드 한글카드 240, 전학",
     "originalPrice": 40000,
     "salePrice": 26000,
@@ -190,12 +130,62 @@
     "ended": false
   },
   {
-    "id": "p_seed2_20",
+    "id": "p_seed2_11",
+    "imageUrl": "images/p14.jpg",
+    "title": "[경주][본사직영] 켄싱턴리조트 경주, 3인",
+    "originalPrice": 359900,
+    "salePrice": 329900,
+    "discountRate": 8,
+    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
+    "ended": false
+  },
+  {
+    "id": "p_seed2_18",
+    "imageUrl": "images/p15.jpg",
+    "title": "감자밭 감자빵 오리지널 냉동, 120g, 10개입, 1개",
+    "originalPrice": 32800,
+    "salePrice": 26990,
+    "discountRate": 18,
+    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
+    "ended": false
+  },
+  {
+    "id": "p_seed3_16",
+    "imageUrl": "images/p16.jpg",
+    "title": "삭스판다 20켤레 남성용 발이 편한 카바 밴딩 중목 양말",
+    "originalPrice": 14900,
+    "salePrice": 7800,
+    "discountRate": 48,
+    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
+    "ended": false
+  },
+  {
+    "id": "p_seed3_18",
+    "imageUrl": "images/p18.jpg",
+    "title": "유한락스 멀티액션 곰팡이제거제, 510ml, 3개",
+    "originalPrice": 13560,
+    "salePrice": 7670,
+    "discountRate": 43,
+    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
+    "ended": false
+  },
+  {
+    "id": "p_seed3_19",
+    "imageUrl": "images/p19.jpg",
+    "title": "다맘 햇호두, 1kg, 1개",
+    "originalPrice": 18900,
+    "salePrice": 11160,
+    "discountRate": 41,
+    "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
+    "ended": false
+  },
+  {
+    "id": "p_seed3_20",
     "imageUrl": "images/p20.jpg",
-    "title": "[양양] 쇼타스위트 양양그랑베이★오늘만 이",
-    "originalPrice": 502000,
-    "salePrice": 240960,
-    "discountRate": 52,
+    "title": "로로벨 와와치약 구취제거 불소, 100g, 5개",
+    "originalPrice": 62500,
+    "salePrice": 25190,
+    "discountRate": 60,
     "landingUrl": "https://link.coupang.com/a/fLNsuG5t5U",
     "ended": false
   }
