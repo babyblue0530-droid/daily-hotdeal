@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-13T15:02:16.609Z",
+  "disclosure": "이 콘텐츠는 링크프라이스 제휴활동의 일환이며, 제휴 링크를 통한 구매 시 수수료를 지급받습니다.",
+  "events": [
+    {
+      "id": "lp-event-kkday-202612",
+      "merchant": "KKday",
+      "merchantCode": "kkday",
+      "approved": true,
+      "title": "KKday 12월 전용 할인코드",
+      "benefit": "10만원 이상 7천원 · 40만원 이상 3만원 할인",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "affiliateUrl": "https://bestmore.net/click.php?m=kkday&a=A100704611&l=9999&tu=https%3A%2F%2Fwww.kkday.com%2Fko%2Fproduct%2Fproductlist",
+      "sourceUrl": "https://ac.linkprice.net/events/6835/original",
+      "codes": [
+        {
+          "code": "LINKPR26067K",
+          "condition": "10만원 이상 구매 시 7천원 할인"
+        },
+        {
+          "code": "LINKPR260530K",
+          "condition": "40만원 이상 구매 시 3만원 할인"
+        }
+      ],
+      "conditions": [
+        "여행일: 2027년 3월 31일까지",
+        "아래 제휴 링크로 접속한 경우에만 코드 사용 가능",
+        "쿠폰 미적용 상품 제외. 예약·결제 전 적용 여부 확인"
+      ],
+      "excludedProductsUrl": "https://docs.google.com/spreadsheets/d/12ovlVKilRGJ8Z5L9l2bjKnzkvzCi_4sPWC_ciZ1njrM/edit?usp=sharing"
+    },
+    {
+      "id": "lp-event-himart-202612",
+      "merchant": "하이마트",
+      "merchantCode": "himart",
+      "approved": true,
+      "title": "하이마트 연말 총결산 세일",
+      "benefit": "대상 가전 쿠폰팩·카드 할인 기획전",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-31",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=himart&a=A100704611&l=9999&l_cd1=3&l_cd2=0&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2FdisplayPlan%2FlistPlanDetail%3FspdpNo%3D13873",
+      "sourceUrl": "https://ac.linkprice.net/exhibitions/1096/original",
+      "highlights": [
+        "LG 대상 상품 최대 23만원 쿠폰팩",
+        "대상 선물가전 15% 카드 즉시할인",
+        "닌텐도 대상 행사 상품 5만원 즉시할인"
+      ],
+      "conditions": [
+        "상품·모델·카드·결제 조건에 따라 혜택이 다릅니다",
+        "모든 상품에 동일한 할인이 적용되는 것은 아닙니다",
+        "현재 가격·행사 조건·재고는 하이마트에서 확인"
+      ]
+    }
+  ]
+}

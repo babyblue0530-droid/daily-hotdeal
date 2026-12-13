@@ -39,7 +39,7 @@
 <meta name="naver-site-verification" content="9dde56b0e749e7c7cc11c42f835de47b46979a2a">
 
 <link rel="stylesheet" href="css/style.css?v=growth-20261213">
-<link rel="stylesheet" href="css/other-deals.css?v=lp-20261213">
+<link rel="stylesheet" href="css/other-deals.css?v=events-20261214">
 <link rel="icon" href="data:,">
 
 <!-- JSON-LD 구조화 데이터 -->
@@ -73,7 +73,7 @@
     <a href="/" class="logo" aria-label="DailyHotdeal 홈으로 이동">
       <span class="logo-daily">Daily</span><span class="logo-hotdeal">Hotdeal</span>
     </a>
-    <nav class="header-nav" aria-label="주요 메뉴"><a href="#otherDeals">다른 쇼핑몰</a> <a href="shopping-guide.html">구매 체크리스트</a></nav>
+    <nav class="header-nav" aria-label="주요 메뉴"><a href="#affiliateEvents">할인코드·기획전</a> <a href="#otherDeals">다른 쇼핑몰</a> <a href="shopping-guide.html">구매 체크리스트</a></nav>
     <button id="adminBtn" class="admin-btn" hidden>관리자</button>
   </div>
 </header>
@@ -95,6 +95,15 @@
     </section>
     <div id="cardGrid" class="card-grid"></div>
     <p id="emptyMsg" class="empty-msg" hidden>등록된 핫딜이 없습니다. 관리자 화면에서 상품을 등록해주세요.</p>
+    <section id="affiliateEvents" class="other-deals" aria-labelledby="affiliateEventsTitle">
+      <h2 id="affiliateEventsTitle" class="shop-section-title">할인코드·진행 중 기획전</h2>
+      <p class="partners-notice">이 콘텐츠는 링크프라이스 제휴활동의 일환이며, 제휴 링크를 통한 구매 시 수수료를 지급받습니다.</p>
+      <p id="affiliateEventBasis" class="other-price-note"></p>
+      <p class="other-price-note">할인코드는 아래 제휴 링크로 접속한 뒤 사용하세요. 대상 상품·최소 구매금액·카드 조건을 확인해 주세요. 종료된 행사는 자동으로 숨겨집니다.</p>
+      <p id="affiliateEventState" class="other-deal-state" role="status" aria-live="polite">행사를 불러오는 중입니다.</p>
+      <div id="affiliateEventGrid" class="affiliate-event-grid"></div>
+      <noscript>할인코드·기획전을 보려면 JavaScript를 활성화해 주세요.</noscript>
+    </section>
     <section id="otherDeals" class="other-deals" aria-labelledby="otherDealsTitle">
       <h2 id="otherDealsTitle" class="shop-section-title">다른 쇼핑몰 핫딜</h2>
       <p class="partners-notice">이 콘텐츠는 링크프라이스 제휴활동의 일환이며, 제휴 링크를 통한 구매 시 수수료를 지급받습니다.</p>
@@ -165,5 +174,6 @@
 <script src="js/app.js?v=growth-20261213"></script>
 <script src="js/admin.js"></script>
 <script src="js/other-deals.js?v=lp-20261213"></script>
+<script src="js/affiliate-events.js?v=events-20261214"></script>
 </body>
 </html>
