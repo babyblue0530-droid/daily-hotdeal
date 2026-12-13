@@ -1,0 +1,87 @@
+{
+  "source": "LinkPrice Affiliate Center BEST",
+  "sourceUrl": "https://ac.linkprice.net/",
+  "checkedAt": "2026-12-13T14:40:09.612Z",
+  "priceNote": "링크프라이스 BEST 표시 가격 기준입니다. 옵션·쿠폰·배송비 및 실제 결제금액은 판매처에서 확인하세요.",
+  "disclosure": "이 콘텐츠는 링크프라이스 제휴활동의 일환이며, 제휴 링크를 통한 구매 시 수수료를 지급받습니다.",
+  "products": [
+    {
+      "name": "[풀무원샘물][딜크릿] 풀무원 샘물 생수 2L X 12병 : 롯데ON",
+      "price": 6550,
+      "originalPrice": 8500,
+      "image": "https://contents.lotteon.com/itemimage/20261209180645/LO/26/54/39/26/93/_2/65/43/92/69/4/LO2654392693_2654392694_1.jpg",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=lotteon&a=A100704611&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2654392693",
+      "merchant": "롯데온",
+      "source": "링크프라이스",
+      "checkedAt": "2026-12-13T14:38:52.365Z",
+      "category": "식품",
+      "id": "lp-1",
+      "productUrl": "https://www.lotteon.com/p/product/LO2654392693"
+    },
+    {
+      "name": "[매일][딜크릿] 매일두유 8종 99.9/서리태/고단백/고단백검은콩 24+24 골라담기 : 롯데ON",
+      "price": 38250,
+      "originalPrice": 56250,
+      "image": "https://contents.lotteon.com/itemimage/20261211111034/LO/27/85/03/58/03/_2/78/50/35/80/4/LO2785035803_2785035804_1.jpg",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=lotteon&a=A100704611&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2785035803",
+      "merchant": "롯데온",
+      "source": "링크프라이스",
+      "checkedAt": "2026-12-13T14:38:53.008Z",
+      "category": "식품",
+      "id": "lp-2",
+      "productUrl": "https://www.lotteon.com/p/product/LO2785035803"
+    },
+    {
+      "name": "[이니스프리]비자 트러블 클렌징폼 150g 2개 : 롯데ON",
+      "price": 13200,
+      "originalPrice": 24000,
+      "image": "https://contents.lotteon.com/itemimage/20261211150854/LO/22/02/87/58/23/_2/20/28/75/82/4/LO2202875823_2202875824_1.jpg",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=lotteon&a=A100704611&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.lotteon.com%2Fp%2Fproduct%2FLO2202875823",
+      "merchant": "롯데온",
+      "source": "링크프라이스",
+      "checkedAt": "2026-12-13T14:38:53.636Z",
+      "category": "뷰티",
+      "id": "lp-3",
+      "productUrl": "https://www.lotteon.com/p/product/LO2202875823"
+    },
+    {
+      "name": "SWITCH2 포켓몬포코피아 + 익스팬션 패스",
+      "price": 111900,
+      "originalPrice": 127900,
+      "image": "https://static2.e-himart.co.kr/contents/goods/00/73/03/87/60/0073038760__POT-R-AAB5B__M_640_640.jpg",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=himart&a=A100704611&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073038760",
+      "merchant": "하이마트",
+      "source": "링크프라이스",
+      "checkedAt": "2026-12-13T14:40:06.211Z",
+      "category": "게임",
+      "id": "lp-4",
+      "productUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0073038760"
+    },
+    {
+      "name": "[고효율가전]쿠쿠 트윈프레셔 압력 전기밥솥(6인) CRP-JHTR0660FLB",
+      "price": 427000,
+      "originalPrice": 588000,
+      "image": "https://static2.e-himart.co.kr/contents/goods/00/21/20/05/90/0021200590__CRP-JHTR0660FLB__M_640_640.jpg",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=himart&a=A100704611&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0021200590",
+      "merchant": "하이마트",
+      "source": "링크프라이스",
+      "checkedAt": "2026-12-13T14:40:07.951Z",
+      "category": "가전",
+      "id": "lp-5",
+      "productUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0021200590"
+    },
+    {
+      "name": "[26년 생산분 즉시출고]팬히터 1200 아이보리 SFH-JS1200 (캠핑 필수품)[5중 안전장치/차일드락 버튼]",
+      "price": 519000,
+      "originalPrice": 620000,
+      "image": "https://static2.e-himart.co.kr/contents/goods/00/15/93/30/97/0015933097__SFH-JS1200__M_640_640.jpg",
+      "affiliateUrl": "https://click.linkprice.com/click.php?m=himart&a=A100704611&l=9999&l_cd1=D&l_cd2=H&tu=https%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0015933097",
+      "merchant": "하이마트",
+      "source": "링크프라이스",
+      "checkedAt": "2026-12-13T14:40:09.607Z",
+      "category": "가전",
+      "id": "lp-6",
+      "productUrl": "https://www.e-himart.co.kr/app/goods/goodsDetail?goodsNo=0015933097"
+    }
+  ]
+}
