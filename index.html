@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <title>DailyHotdeal | 오늘의 쿠팡 골드박스 핫딜 모음</title>
-<meta name="description" content="쿠팡 파트너스가 엄선한 골드박스 핫딜! 최저가 특가 상품을 한눈에 확인하세요.">
-<meta name="keywords" content="쿠팡 핫딜, 골드박스, 쿠팡 특가, 오늘의 핫딜, 로켓배송 할인, 쿠팡 최저가">
+<meta name="description" content="생활용품·식품·여행 등 쿠팡 골드박스 상품을 구성과 가격 기준 시각으로 비교하는 독립 상품 안내 사이트입니다.">
+<meta name="keywords" content="쿠팡 핫딜, 골드박스, 생활용품 할인, 식품 할인, 여행 이용권">
 <meta name="robots" content="index, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="content-language" content="ko-KR">
@@ -21,7 +21,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DailyHotdeal">
 <meta property="og:title" content="DailyHotdeal | 오늘의 쿠팡 골드박스 핫딜 모음">
-<meta property="og:description" content="쿠팡 파트너스가 엄선한 골드박스 핫딜! 최저가 특가 상품을 한눈에 확인하세요.">
+<meta property="og:description" content="생활용품·식품·여행 등 쿠팡 골드박스 상품을 구성과 가격 기준 시각으로 비교하는 독립 상품 안내 사이트입니다.">
 <meta property="og:url" content="https://daily-hotdeal.com">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://daily-hotdeal.com/og-image.png">
@@ -32,13 +32,13 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DailyHotdeal | 오늘의 쿠팡 골드박스 핫딜 모음">
-<meta name="twitter:description" content="쿠팡 파트너스가 엄선한 골드박스 핫딜! 최저가 특가 상품을 한눈에 확인하세요.">
+<meta name="twitter:description" content="생활용품·식품·여행 등 쿠팡 골드박스 상품을 구성과 가격 기준 시각으로 비교하는 독립 상품 안내 사이트입니다.">
 <meta name="twitter:image" content="https://daily-hotdeal.com/og-image.png">
 
 <!-- 네이버 사이트 인증 -->
 <meta name="naver-site-verification" content="9dde56b0e749e7c7cc11c42f835de47b46979a2a">
 
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=growth-20261213">
 <link rel="icon" href="data:,">
 
 <!-- JSON-LD 구조화 데이터 -->
@@ -49,7 +49,7 @@
   "name": "DailyHotdeal",
   "alternateName": "데일리핫딜",
   "url": "https://daily-hotdeal.com",
-  "description": "쿠팡 파트너스가 엄선한 골드박스 핫딜! 최저가 특가 상품을 한눈에 확인하세요.",
+  "description": "생활용품·식품·여행 등 쿠팡 골드박스 상품을 구성과 가격 기준 시각으로 비교하는 독립 상품 안내 사이트입니다.",
   "inLanguage": "ko-KR"
 }
 </script>
@@ -72,6 +72,7 @@
     <a href="/" class="logo" aria-label="DailyHotdeal 홈으로 이동">
       <span class="logo-daily">Daily</span><span class="logo-hotdeal">Hotdeal</span>
     </a>
+    <nav class="header-nav" aria-label="주요 메뉴"><a href="shopping-guide.html">구매 체크리스트</a></nav>
     <button id="adminBtn" class="admin-btn" hidden>관리자</button>
   </div>
 </header>
@@ -79,11 +80,17 @@
 <main class="main">
   <div class="main-inner">
     <h1 class="page-title">오늘의 추천 할인 상품</h1>
-    <p class="page-subtitle">할인율은 실시간으로 바뀔 수 있어요</p>
+    <p class="page-subtitle">구성·조건을 비교하고 필요한 상품만 골라보세요.</p>
     <p id="priceBasis" class="price-basis" hidden></p>
 
     <p class="partners-notice">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
 
+    <p id="staleNotice" class="stale-notice" hidden>지난 기준의 가격입니다. 현재 가격·재고·행사 진행 여부는 쿠팡에서 확인해 주세요.</p>
+    <a id="shoppingGuideLink" class="guide-callout" href="shopping-guide.html"><strong>할인율만 보고 고르기 전에</strong><span>용량·구성·예약 조건을 확인하는 구매 체크리스트 읽기</span></a>
+    <section class="deal-tools" aria-label="상품 찾기">
+      <div id="categoryFilters" class="category-filters" role="group" aria-label="상품 분류"></div>
+      <div class="result-toolbar"><p id="resultCount" role="status" aria-live="polite"></p><div class="sort-label"><label for="dealSort">정렬</label><select id="dealSort"><option value="discount">할인율 높은 순</option><option value="price">가격 낮은 순</option></select></div></div>
+    </section>
     <div id="cardGrid" class="card-grid"></div>
     <p id="emptyMsg" class="empty-msg" hidden>등록된 핫딜이 없습니다. 관리자 화면에서 상품을 등록해주세요.</p>
   </div>
@@ -91,6 +98,7 @@
 
 <footer class="site-footer">
   <div class="footer-inner">
+    <p class="site-explainer">DailyHotdeal은 쿠팡의 공식 사이트가 아닌 독립 상품 안내 사이트입니다. 가격·할인율은 표시된 기준 시각의 파트너스 화면 기준이며, 현재 가격과 구매 조건은 쿠팡에서 확인하세요.</p>
     <p class="copyright">&copy; <span id="year"></span> DailyHotdeal. All rights reserved.</p>
   </div>
 </footer>
@@ -143,7 +151,7 @@
   </div>
 </div>
 
-<script src="js/app.js?v=20261213"></script>
+<script src="js/app.js?v=growth-20261213"></script>
 <script src="js/admin.js"></script>
 </body>
 </html>
