@@ -76,6 +76,17 @@ button { font-family: inherit; cursor: pointer; }
   margin: 0 0 28px;
   font-size: 15px;
 }
+.page-subtitle:has(+ .price-basis:not([hidden])) { margin-bottom: 6px; }
+.price-basis {
+  display: inline-block;
+  margin: 0 0 24px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: #fff4f3;
+  color: var(--color-red);
+  font-size: 14px;
+  font-weight: 600;
+}
 
 .card-grid {
   display: grid;
@@ -195,16 +206,6 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 /* Geo block */
-.geo-block {
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 20px;
-}
-.geo-block-inner h1 { font-size: 22px; margin-bottom: 12px; }
-.geo-block-inner p { color: var(--color-gray-600); }
 
 /* Modal */
 .modal {

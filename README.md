@@ -8,9 +8,10 @@
 daily-hotdeal/
 ├── index.html          # 메인 페이지 (SEO/GEO 메타, 헤더/메인/푸터, 관리자 모달)
 ├── css/style.css        # 전체 스타일 (반응형)
-├── js/geo-block.js      # 한국 전용 접근 제한 (클라이언트 GEO IP 체크)
 ├── js/app.js            # 카드 렌더링, localStorage 읽기
 ├── js/admin.js          # 관리자 CRUD, Claude in Chrome 연동 함수
+├── meta.json            # 가격 기준일(updatedAt)
+├── og-image.png         # 공유 미리보기 이미지(1200x630)
 ├── sitemap.xml
 ├── robots.txt
 └── CNAME                # daily-hotdeal.com 커스텀 도메인
@@ -86,12 +87,16 @@ dhImportProduct({
 
 할인율은 자동 계산되므로 넘기지 않아도 됩니다. 값을 확인한 뒤 **등록** 버튼을 누르면 됩니다.
 
-## 한국 전용 서비스 안내
+## 가격 기준일 (meta.json)
 
-GitHub Pages는 정적 호스팅이라 서버 단에서 IP를 차단할 수 없습니다. 대신
-`js/geo-block.js`가 무료 GEO IP API(ipapi.co)로 접속 국가를 확인해 KR이 아니면
-안내 화면만 보여주고 콘텐츠를 숨깁니다. API 호출이 실패하면 접근을 막지 않습니다(fail-open).
-더 엄격한 차단이 필요하면 Cloudflare 등 프록시 뒤에서 Workers로 국가 차단을 추가하는 것을 권장합니다.
+`meta.json`의 `updatedAt`(YYYY-MM-DD)이 화면에 "가격 기준일"로 표시됩니다.
+기준일이 오늘(한국 시간)이 아니면 제목이 "오늘의 추천 할인 상품"에서 "추천 할인 상품"으로 바뀝니다.
+`products.json`을 갱신할 때 `meta.json`의 `updatedAt`도 같은 날짜로 함께 바꿔주세요.
+
+## 해외 접속 차단 제거 (2026-12)
+
+예전에는 `js/geo-block.js`가 해외 IP에 콘텐츠를 숨겼지만, 구글 검색 로봇이 미국에서
+접속하기 때문에 검색 노출을 막을 수 있어 제거했습니다.
 
 ## SEO/GEO 체크리스트
 
@@ -105,5 +110,4 @@ GitHub Pages는 정적 호스팅이라 서버 단에서 IP를 차단할 수 없�
 
 ## OG 이미지
 
-`og:image`가 `https://daily-hotdeal.com/og-image.png`로 지정되어 있습니다.
-저장소 루트에 1200x630 크기의 `og-image.png`를 추가해주세요 (카카오톡/페이스북 공유 미리보기용).
+저장소 루트의 `og-image.png`(1200x630)가 카카오톡/페이스북 공유 미리보기로 쓰입니다.

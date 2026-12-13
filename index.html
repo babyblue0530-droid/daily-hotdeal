@@ -25,6 +25,9 @@
 <meta property="og:url" content="https://daily-hotdeal.com">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://daily-hotdeal.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DailyHotdeal 쿠팡 골드박스 핫딜 모음">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
@@ -62,14 +65,7 @@
 </head>
 <body>
 
-<div id="geo-block" class="geo-block" hidden>
-  <div class="geo-block-inner">
-    <h1>서비스 접근 제한 안내</h1>
-    <p>DailyHotdeal은 대한민국 내에서만 이용 가능한 서비스입니다.</p>
-  </div>
-</div>
-
-<div id="app" hidden>
+<div id="app">
 
 <header class="site-header">
   <div class="header-inner">
@@ -84,6 +80,7 @@
   <div class="main-inner">
     <h1 class="page-title">오늘의 추천 할인 상품</h1>
     <p class="page-subtitle">할인율은 실시간으로 바뀔 수 있어요</p>
+    <p id="priceBasis" class="price-basis" hidden></p>
 
     <div id="cardGrid" class="card-grid"></div>
     <p id="emptyMsg" class="empty-msg" hidden>등록된 핫딜이 없습니다. 관리자 화면에서 상품을 등록해주세요.</p>
@@ -145,7 +142,6 @@
   </div>
 </div>
 
-<script src="js/geo-block.js"></script>
 <script src="js/app.js"></script>
 <script src="js/admin.js"></script>
 </body>

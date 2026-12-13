@@ -14,6 +14,7 @@
  */
 window.DH_STORAGE_KEY = "dh_products";
 window.DH_PRODUCTS_JSON_URL = "products.json";
+window.DH_META_JSON_URL = "meta.json";
 
 function dhGetProducts() {
   try {
@@ -127,8 +128,41 @@ function dhCheckAdminAccess() {
   }
 }
 
+/*
+ * 가격 기준일 표시
+ * meta.json의 updatedAt(YYYY-MM-DD)을 읽어 "가격 기준일"을 보여준다.
+ * 기준일이 오늘(한국 시간)이 아니면 제목에서 "오늘의"를 빼서
+ * 지난 가격이 오늘 가격처럼 보이지 않게 한다.
+ * products.json을 갱신할 때 meta.json의 updatedAt도 함께 바꿔야 한다.
+ */
+function dhTodayKST() {
+  var now = new Date(Date.now() + 9 * 60 * 60 * 1000);
+  return now.toISOString().slice(0, 10);
+}
+
+function dhRenderPriceBasis() {
+  fetch(window.DH_META_JSON_URL, { cache: "no-store" })
+    .then(function (res) { return res.ok ? res.json() : null; })
+    .then(function (meta) {
+      if (!meta || !/^\d{4}-\d{2}-\d{2}$/.test(meta.updatedAt || "")) return;
+      var parts = meta.updatedAt.split("-");
+      var label = Number(parts[0]) + "년 " + Number(parts[1]) + "월 " + Number(parts[2]) + "일";
+      var basis = document.getElementById("priceBasis");
+      var title = document.querySelector(".page-title");
+      if (meta.updatedAt === dhTodayKST()) {
+        basis.textContent = "가격 기준: " + label + " (오늘 업데이트)";
+      } else {
+        basis.textContent = "가격 기준: " + label + " · 지금 가격은 쿠팡에서 꼭 확인해 주세요";
+        if (title) title.textContent = "추천 할인 상품";
+      }
+      basis.hidden = false;
+    })
+    .catch(function () {});
+}
+
 document.addEventListener("DOMContentLoaded", function () {
   document.getElementById("year").textContent = new Date().getFullYear();
   dhCheckAdminAccess();
   dhRenderCards();
+  dhRenderPriceBasis();
 });
