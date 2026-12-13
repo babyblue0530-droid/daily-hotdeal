@@ -73,7 +73,7 @@ function dhRenderCardsFromData(allProducts) {
         '<div class="deal-info">' +
           '<div class="deal-title">' + dhEscapeHtml(p.title) + '</div>' +
           '<div class="price-row">' +
-            '<span class="original-price">' + dhFormatPrice(p.originalPrice) + '</span>' +
+            (p.originalPrice != null && Number(p.originalPrice) > 0 ? '<span class="original-price">' + dhFormatPrice(p.originalPrice) + '</span>' : '') +
             '<span class="sale-price">' + dhFormatPrice(p.salePrice) + '</span>' +
             '<span class="discount-badge">' + dhEscapeHtml(p.discountRate) + '%</span>' +
           '</div>' +
@@ -147,6 +147,7 @@ function dhRenderPriceBasis() {
       if (!meta || !/^\d{4}-\d{2}-\d{2}$/.test(meta.updatedAt || "")) return;
       var parts = meta.updatedAt.split("-");
       var label = Number(parts[0]) + "년 " + Number(parts[1]) + "월 " + Number(parts[2]) + "일";
+      if (/^\d{2}:\d{2}:\d{2}$/.test(meta.updatedTime || "")) label += " " + meta.updatedTime + " (한국 시간)";
       var basis = document.getElementById("priceBasis");
       var title = document.querySelector(".page-title");
       if (meta.updatedAt === dhTodayKST()) {
