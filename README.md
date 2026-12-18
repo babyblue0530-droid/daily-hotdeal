@@ -111,3 +111,7 @@ dhImportProduct({
 ## OG 이미지
 
 저장소 루트의 `og-image.png`(1200x630)가 카카오톡/페이스북 공유 미리보기로 쓰입니다.
+
+## LinkPrice 제휴처 승인 필터
+
+`js/linkprice-merchants.js`가 계정(A100704611)에서 승인완료·자동 승인된 링크프라이스 제휴처 목록을 가지고 있고, `js/other-deals.js`와 `js/affiliate-events.js`는 이 목록에 없는 머천트의 상품·행사를 화면에 그리지 않습니다. 승인 상태가 바뀌면 이 파일의 `approved`/`rejected`를 갱신하고 `checkedAt`을 고쳐 주세요. 승인거부(트립닷컴·호텔스닷컴·알리익스프레스) 상태에서는 수익이 지급되지 않습니다.
