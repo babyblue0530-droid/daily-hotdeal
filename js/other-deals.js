@@ -4,7 +4,15 @@
   function text(tag, cls, value) { var el=document.createElement(tag); el.className=cls||''; el.textContent=value; return el; }
   function money(value) { return Number(value).toLocaleString('ko-KR')+'원'; }
   function track(name, params) { if(typeof window.gtag==='function') window.gtag('event',name,params); }
-  function allowed(raw) { try { var url=new URL(raw); return url.protocol==='https:'&&url.hostname==='click.linkprice.com'&&url.searchParams.get('a')==='A100704611'; } catch(e) { return false; } }
+  function allowed(raw) {
+    try {
+      var url=new URL(raw);
+      if(url.protocol!=='https:'||url.hostname!=='click.linkprice.com'||url.searchParams.get('a')!=='A100704611') return false;
+      // 승인완료/자동 승인된 제휴처만 수익이 지급되므로, 승인 목록에 있는 머천트만 노출합니다.
+      var code=url.searchParams.get('m')||'';
+      return typeof window.LP_isApprovedMerchant==='function'&&window.LP_isApprovedMerchant(code);
+    } catch(e) { return false; }
+  }
   function render(data) {
     var grid=document.getElementById('otherDealGrid'), state=document.getElementById('otherDealState');
     if(!grid) return;

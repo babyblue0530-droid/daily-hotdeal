@@ -4,6 +4,8 @@
   function node(tag, cls, value) { var n=document.createElement(tag); n.className=cls||''; n.textContent=value||''; return n; }
   function todayKST() { return new Date(Date.now()+9*3600000).toISOString().slice(0,10); }
   function valid(e, day) {
+    // 승인완료/자동 승인된 제휴처만 수익이 지급되므로, 승인 목록에 있는 머천트만 노출합니다.
+    if(typeof window.LP_isApprovedMerchant!=='function'||!window.LP_isApprovedMerchant(e&&e.merchantCode)) return false;
     if(!e||e.approved!==true||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.startDate||'')||!/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(e.endDate||'')) return false;
     if(e.startDate>day||e.endDate<day) return false;
     try { var u=new URL(e.affiliateUrl), target=new URL(u.searchParams.get('tu'));
